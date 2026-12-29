@@ -1,0 +1,6 @@
+{
+  "name": "DeeqFinder",
+  "description": "Discover international scholarship opportunities, verify eligibility, organize documents, and manage applications with confidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
